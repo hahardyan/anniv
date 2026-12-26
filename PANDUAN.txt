@@ -1,0 +1,41 @@
+OUR LITTLE JOURNEY   •   RUS & PIO
+01   Awal Pertemuan   /   Februari 2021
+
+Satu perangkat
+Buka index.html di Chrome atau Edge. Tidak perlu internet.
+Map melebar mengikuti rasio layar HP. Resolusi map otomatis mengikuti kerapatan piksel layar hingga 1920 × 1080. Ketuk ikon empat sudut untuk masuk atau keluar layar penuh.
+Jika browser tidak mendukung layar penuh, tampilan tetap menyesuaikan layar.
+Pegang HP mendatar. Saat orientasi HP terkunci tegak, tampilan diputar otomatis.
+Geser joystick kiri untuk berjalan empat arah. Lepas untuk berhenti.
+A menuju target aktif atau berinteraksi saat dekat. B menghentikan jalan otomatis.
+Kontrol disembunyikan selama dialog dan ketika menunggu giliran pasangan.
+Pilih Mulai cerita. Ketuk layar atau tekan Spasi untuk menyelesaikan teks, lalu ketuk lagi untuk lanjut. Dalam mode berdua, kedua pemain harus siap di setiap dialog.
+Pio mulai di pintu masuk. Ketuk nama Angel atau Demon di atas meja.
+Pilih jawaban saat mereka bertanya. Sapa keduanya dalam urutan bebas.
+Ketuk bintang di meja kiri agar Pio duduk. Rus akan melirik dari pintu.
+Pilih Lanjut, lalu ketuk Pio, bintang di atasnya, atau Hampiri Pio.
+Rus akan berjalan ke samping kursi Pio. Pilih sapaan untuk berkenalan.
+Kamu juga bisa berjalan dengan WASD atau tombol panah dan menekan E di dekat Pio.
+Tanda ♥ menyimpan kenangan opsional yang bisa dilihat sebelum menyapa.
+Tombol Suara aktif mematikan efek dialog di perangkat masing-masing.
+Main lagi akan mengulang cerita dari awal.
+
+Dua perangkat
+Ekstrak ZIP di laptop dengan Node.js 18+ lalu jalankan Mulai-Windows.bat
+atau buka terminal di folder ini dan jalankan node server.js.
+Hubungkan kedua perangkat ke Wi-Fi pribadi yang sama. Di setiap browser,
+buka satu alamat yang tampil, Rus di perangkat pertama dan Pio di perangkat
+kedua. Pilih alamat Wi-Fi laptop, misalnya 192.168.1.10, bukan 127.0.0.1.
+Jika diminta firewall Windows, izinkan hanya di jaringan privat.
+Masing-masing menekan Lanjut untuk membaca bersama. Pemain Pio memilih
+jawaban perkenalan. Pemain Rus mengambil alih setelah Pio duduk.
+Pio tetap duduk saat Rus menghampiri mejanya. Hanya Rus yang memilih
+pembuka. Bila terputus, buka lagi alamat peran yang sama. Tutup terminal
+atau tekan Ctrl+C untuk berhenti. Server satu sesi tanpa kata sandi, hanya
+untuk jaringan tepercaya. Progres hilang ketika server dimatikan.
+
+Cerita asli menjadi dasar urutan adegan. Dialog, tugas, dan tata ruang adalah
+contoh. Ubah teks di story.js. Model dan kamera ada di office.js. Kontrol dan
+antarmuka di play.js dan index.html. Grafis menggunakan Canvas 2D dan sprite PNG.
+
+Animasi jalan menggunakan walk.png. Dua kolom kiri untuk Rus, dua kolom kanan untuk Pio. Urutan baris dari atas adalah depan, samping, belakang.
